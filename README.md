@@ -2,13 +2,13 @@
 
 Hold **Shift** while dragging a window to snap it into one of ten layouts on Windows 11. Then click a live preview to put another app beside it.
 
-[![Download ShiftTile for Windows](docs/download.svg)](https://github.com/ehiser95/ShiftTile/releases/download/v1.0.0/ShiftTile-Setup-1.0.0-x64.exe)
+[![Download ShiftTile for Windows](docs/download.svg)](https://github.com/ehiser95/ShiftTile/releases/latest/download/ShiftTile-Setup-x64.exe)
 
-**Windows 11 x64** · [Version 1.0.0](https://github.com/ehiser95/ShiftTile/releases/tag/v1.0.0) · [All releases](https://github.com/ehiser95/ShiftTile/releases)
+**Windows 11 x64** · [Latest release](https://github.com/ehiser95/ShiftTile/releases/latest) · [All releases](https://github.com/ehiser95/ShiftTile/releases)
 
 ## Install
 
-1. Download and run [ShiftTile-Setup-1.0.0-x64.exe](https://github.com/ehiser95/ShiftTile/releases/download/v1.0.0/ShiftTile-Setup-1.0.0-x64.exe). The installer is unsigned, so Windows may show a publisher warning.
+1. Download and run [ShiftTile-Setup-x64.exe](https://github.com/ehiser95/ShiftTile/releases/latest/download/ShiftTile-Setup-x64.exe). The installer is unsigned, so Windows may show a publisher warning.
 2. Leave **Start ShiftTile when I sign in to Windows** checked if you want it to run automatically.
 3. Select **Launch ShiftTile** and finish setup. Look for the ShiftTile icon in the system tray, including under the hidden icons arrow.
 
