@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="54" viewBox="0 0 310 54">
+  <rect width="310" height="54" rx="9" fill="#087564"/>
+  <path d="M28 15v16m-7-7 7 7 7-7M18 32v6h20v-6" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="53" y="33" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="bold" fill="white">Download ShiftTile for Windows</text>
+</svg>
